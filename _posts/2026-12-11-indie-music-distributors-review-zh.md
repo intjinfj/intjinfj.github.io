@@ -2,7 +2,7 @@
 layout: post
 title: "关于独立音乐人：怎么选择音乐平台"
 description: "亲测 28 家中国和国际音乐分发商（DistroKid、TuneCore、Ditto、Amuse、CD Baby 等），只推荐 4 家，另附免费歌单投稿、智能链接和母带处理工具。"
-date: 2026-12-11 19:30:00 +0800
+date: 2026-12-11 19:00:00 +0800
 lang: zh-CN
 tags: [音乐分发, 音乐发行, 独立音乐人, 音乐人, 音乐行业, 音乐推广, 歌单投稿, Spotify, 母带处理, 智能链接, 版税, 刷量, 艺术家认证, DistroKid, TuneCore, CD Baby, Ditto Music]
 ---
