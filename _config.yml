@@ -11,3 +11,5 @@ plugins:
   - jekyll-sitemap
 header_pages:
   - about.md
+webmaster_verifications:
+  google: "Eml3csODyU0LseRiX8We31XqvNTb2F-AKktI-_gP6-E"
