@@ -4,8 +4,10 @@ title: "I Reviewed 28 Music Distributors for Independent Artists — Here Are th
 description: "Hands-on review of 28 music distributors (DistroKid, TuneCore, Ditto, Amuse, CD Baby & more) for indie artists, plus free playlist pitching and mastering tools."
 date: 2026-12-11 18:00:00 +0800
 lang: en
-tags: [music-distribution, indie-music, independent-artist, music-industry, music-marketing]
+tags: [music-distribution, indie-music, independent-artist, music-industry, music-marketing, playlist-pitching, spotify, mastering, smart-links, royalties, artificial-streaming, artist-verification, distrokid, tunecore, cd-baby, ditto-music, netease-cloud-music, music-distributor-review, review]
 ---
+
+*中文版：[关于独立音乐人：怎么选择音乐平台](/2026/12/11/indie-music-distributors-review-zh.html)*
 
 *An honest, hands-on comparison of global and Chinese music distribution platforms, hidden fees, artificial streaming policies, plus free playlist & mastering tools.*
 
