@@ -5,6 +5,13 @@ description: "亲测 28 家中国和国际音乐分发商（DistroKid、TuneCore
 date: 2026-12-11 19:00:00 +0800
 lang: zh-CN
 tags: [音乐分发, 音乐发行, 独立音乐人, 音乐人, 音乐行业, 音乐推广, 歌单投稿, Spotify, 母带处理, 智能链接, 版税, 刷量, 艺术家认证, DistroKid, TuneCore, CD Baby, Ditto Music, 音乐分发商评测, 评测]
+alternates:
+  - lang: en
+    url: /2026/12/11/indie-music-distributors-review.html
+  - lang: zh-CN
+    url: /2026/12/11/indie-music-distributors-review-zh.html
+  - lang: x-default
+    url: /2026/12/11/indie-music-distributors-review.html
 ---
 
 *English version: [I Reviewed 28 Music Distributors for Independent Artists](/2026/12/11/indie-music-distributors-review.html)*

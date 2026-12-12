@@ -5,6 +5,13 @@ description: "Hands-on review of 28 music distributors (DistroKid, TuneCore, Dit
 date: 2026-12-11 18:00:00 +0800
 lang: en
 tags: [music-distribution, indie-music, independent-artist, music-industry, music-marketing, playlist-pitching, spotify, mastering, smart-links, royalties, artificial-streaming, artist-verification, distrokid, tunecore, cd-baby, ditto-music, netease-cloud-music, music-distributor-review, review]
+alternates:
+  - lang: en
+    url: /2026/12/11/indie-music-distributors-review.html
+  - lang: zh-CN
+    url: /2026/12/11/indie-music-distributors-review-zh.html
+  - lang: x-default
+    url: /2026/12/11/indie-music-distributors-review.html
 ---
 
 *中文版：[关于独立音乐人：怎么选择音乐平台](/2026/12/11/indie-music-distributors-review-zh.html)*
