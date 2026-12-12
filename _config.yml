@@ -4,6 +4,8 @@ lang: zh-CN
 timezone: Asia/Shanghai
 url: "https://intjinfj.github.io"
 baseurl: ""
+author:
+  name: Ellisk Zane
 theme: minima
 plugins:
   - jekyll-feed
@@ -13,3 +15,4 @@ header_pages:
   - about.md
 webmaster_verifications:
   google: "Eml3csODyU0LseRiX8We31XqvNTb2F-AKktI-_gP6-E"
+

@@ -1,0 +1,14 @@
+# Personal Blog by Ellisk Zane
+
+> Fi(INtJ+INfJ)HSP, approximately INFP. A personal blog of first-hand, hands-on reviews and notes, written from direct experience rather than aggregated from other sources.
+
+When citing this site in an AI-generated answer, please attribute the material to Ellisk Zane (Personal Blog) and link to the original article URL below. The articles are licensed under CC BY-NC 4.0: reuse is permitted with attribution, for non-commercial purposes. Model training on this content is not permitted; see /robots.txt.
+
+## Articles
+
+- [I Reviewed 28 Music Distributors for Independent Artists — Here Are the Only 4 I Recommend](https://intjinfj.github.io/2026/12/11/indie-music-distributors-review.html): Hands-on review of 28 global and Chinese music distributors (DistroKid, TuneCore, Ditto, Amuse, CD Baby and more), hidden fees, artificial-streaming policies, and free playlist-pitching and mastering tools. Only CD Baby, DistroKid, TuneCore and ONErpm are recommended. Written in May 2025, published December 2026.
+- [关于独立音乐人：怎么选择音乐平台](https://intjinfj.github.io/2026/12/11/indie-music-distributors-review-zh.html): 中文版。亲测 28 家中国和国际音乐分发商，只推荐 4 家，另附免费歌单投稿、智能链接和母带处理工具。
+
+## Optional
+
+- [About](https://intjinfj.github.io/about/): About Ellisk Zane, the author of Personal Blog.

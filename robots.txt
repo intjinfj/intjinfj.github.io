@@ -1,7 +1,40 @@
----
-layout: null
----
+# Personal Blog - https://intjinfj.github.io/
+# Policy: search and citation crawlers are welcome.
+# Model-training crawlers are not.
+
 User-agent: *
 Allow: /
 
-Sitemap: {{ site.url }}/sitemap.xml
+# AI search / citation indexers: allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Model training: disallowed
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://intjinfj.github.io/sitemap.xml
