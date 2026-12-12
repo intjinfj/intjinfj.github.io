@@ -35,6 +35,8 @@ User-agent: Bytespider
 Disallow: /
 
 User-agent: Google-Extended
+# Allow only the music-distributor review (EN + ZH) for Gemini citations
+Allow: /2026/12/11/indie-music-distributors-review
 Disallow: /
 
 Sitemap: https://intjinfj.github.io/sitemap.xml
